@@ -1,28 +1,75 @@
-.like-icon .heart__contour { transition: fill .1s linear; }
-.like-icon .heart__core { transition: fill .3s linear .03s; }
-.like-icon .heart__main-body { transition: fill .3s linear; }
-.like-icon .heart__sparks { transition: opacity .3s ease-in; }
-.like-icon .heart { transform-origin: center; }
-.card__icon-button:focus-visible { outline: none; border-color: var(--outline-color); transition: border-color .3s ease; }
-.card__icon-button:focus:not(:focus-visible) { outline: none; }
-.card__icon-button:hover .heart__core { fill: var(--accent-color); transition-delay: 0s; }
-.card__icon-button:hover .heart__main-body { fill: var(--accent-color); transition-delay: .05s; }
+.like-icon .heart__contour {
+  transition: fill .1s linear;
+}
+.like-icon .heart__core {
+  transition: fill .3s linear .03s;
+}
+.like-icon .heart__main-body {
+  transition: fill .3s linear;
+}
+.like-icon .heart__sparks {
+  transition: opacity .3s ease-in;
+}
+.like-icon .heart {
+  transform-origin: center;
+}
+.card__icon-button:focus-visible {
+  outline: none;
+  border-color: var(--outline-color);
+  transition: border-color .3s ease;
+}
+.card__icon-button:focus:not(:focus-visible) {
+  outline: none;
+}
+.card__icon-button:hover .heart__core {
+  fill: var(--accent-color);
+  transition-delay: 0s;
+}
+.card__icon-button:hover .heart__main-body {
+  fill: var(--accent-color);
+  transition-delay: .05s;
+}
 .card__icon-button:active .heart__core,
-.card__icon-button:active .heart__main-body { fill: var(--accent-color); transition-delay: 0s; }
+.card__icon-button:active .heart__main-body {
+  fill: var(--accent-color);
+  transition-delay: 0s;
+}
 .like-icon.is-liked .heart__core,
-.like-icon.is-liked .heart__main-body { fill: var(--accent-color); transition: fill .3s linear; }
-.like-icon.is-liked .heart__contour { fill: var(--accent-color); transition: fill .3s linear .06s; }
-.like-icon.is-liked .heart { animation: heart-scale .3s ease-in .1s both; }
-.like-icon.is-liked .heart__sparks { animation: heart-sparks .3s ease-in .3s both; }
-
+.like-icon.is-liked .heart__main-body {
+  fill: var(--accent-color);
+  transition: fill .3s linear;
+}
+.like-icon.is-liked .heart__contour {
+  fill: var(--accent-color);
+  transition: fill .3s linear .06s;
+}
+.like-icon.is-liked .heart {
+  animation: heart-scale .3s ease-in .1s both;
+}
+.like-icon.is-liked .heart__sparks {
+  animation: heart-sparks .3s ease-in .3s both;
+}
 @keyframes heart-scale {
-  from { transform: scale(1); }
-  to { transform: scale(1.25); }
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.25);
+  }
 }
 @keyframes heart-sparks {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
 }
