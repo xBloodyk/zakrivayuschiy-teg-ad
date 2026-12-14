@@ -4,6 +4,7 @@
   color: var(--main-color);
   font-family: var(--font-main);
   font-weight: var(--font-weight-main);
+  font-variation-settings: "wght" var(--font-weight-main);
   background-color: var(--page-background);
   background-image:
     repeating-linear-gradient(90deg, transparent 0 1px, #d3d3d3 1px 2px),
@@ -52,6 +53,15 @@
   object-fit: cover;
   overflow: hidden;
 }
+/* Разные фильтры для изображений карточек */
+.card__image--start { filter: grayscale(0.35) brightness(0.9); }
+.card__image--blank { filter: saturate(0.65) contrast(1.15); }
+.card__image--first-project { filter: sepia(0.25) hue-rotate(315deg); }
+.card__image--team { filter: hue-rotate(55deg) saturate(0.8); }
+.card__image--strategy { filter: contrast(1.2) brightness(1.05); }
+.card__image--focus { filter: blur(1px) saturate(1.2); }
+.card__image--now { filter: grayscale(0.2) sepia(0.35) contrast(1.1); }
+
 .card__watermark {
   position: absolute;
   z-index: 1;
@@ -65,10 +75,17 @@
   text-transform: uppercase;
   color: #000;
   -webkit-text-stroke: 1px var(--surface-color);
+  text-stroke: 1px var(--surface-color);
   paint-order: stroke fill;
 }
-@supports not (-webkit-text-stroke: 1px white) {
-  .card__watermark { text-shadow: 1px 1px var(--surface-color), -1px -1px var(--surface-color), 1px -1px var(--surface-color), -1px 1px var(--surface-color); }
+@supports not ((-webkit-text-stroke: 1px white) or (text-stroke: 1px white)) {
+  .card__watermark {
+    text-shadow:
+      1px 1px var(--surface-color),
+      -1px -1px var(--surface-color),
+      1px -1px var(--surface-color),
+      -1px 1px var(--surface-color);
+  }
 }
 .card__content { display: flex; flex-direction: column; align-items: flex-end; gap: 25px; padding: 25px; }
 .card__text { display: flex; flex-direction: column; gap: 25px; inline-size: 100%; font-size: 18px; line-height: 21px; }
