@@ -3,7 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#e7e7e7" />
+    <meta name="description" content="Мой путь обучения — от первого шага до новых открытий." />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +14,233 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="floppy-icon" viewBox="0 0 21 21">
+        <path d="M3 1h13l4 4v15H1V1h2Zm2 0v6h10V1M5 20v-8h11v8M7 3v3h6V3" fill="none" stroke="currentColor" stroke-width="2" />
+      </symbol>
+      <symbol id="heart-shape" viewBox="0 0 39 36">
+        <g class="heart">
+          <path class="heart__core" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+          <path class="heart__contour" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+          <path class="heart__main-body" d="M19.5 30.7C14.6 26.2 6 17.8 6 11.5 6 7.4 8.3 5 12 5c3.2 0 5.6 2.4 7.5 5.3C21.4 7.4 23.8 5 27 5c3.7 0 6 2.4 6 6.5 0 6.3-8.6 14.7-13.5 19.2Z" />
+        </g>
+        <path class="heart__sparks" d="M2 4 0 2m37 2 2-2M1 18h-1m38 0h1M19.5 0v-1" />
+      </symbol>
+    </svg>
+
+    <header class="header content-width">
+      <a class="header__logo" href="#top" aria-label="Закрывающий тег — наверх">
+        <span class="header__logo-main">&lt;/HTML&gt;</span>
+        <span class="header__logo-caption">закрывающий тег</span>
+      </a>
+    </header>
+
+    <main class="main" id="top">
+      <section class="cards content-width" aria-label="Мой путь обучения">
+        <article class="card">
+          <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+          <img class="card__image card__image--start" src="./images/image.png" alt="Фургончик на ночной дороге, фиолетовая палитра" loading="lazy" />
+          <span class="card__watermark" aria-hidden="true">&lt;/HTML&gt;</span>
+          <div class="card__content">
+            <div class="card__text">
+              <p>Это было самое начало пути. На этом этапе важно было проникнуться основами и настроиться на учёбу. И, возможно, подумать, как новые знания могут повлиять на ваше будущее.</p>
+              <p class="card__memory">В начале мне было интересно узнать, как устроена разработка. Я постепенно привыкал(а) к новому формату и учился(ась) не бояться незнакомых задач.</p>
+            </div>
+            <div class="card__buttons">
+              <button class="card__icon-button" type="button" aria-label="Поставить отметку Нравится">
+                <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="heart__core" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__contour" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__main-body" d="M19.5 30.7C14.6 26.2 6 17.8 6 11.5 6 7.4 8.3 5 12 5c3.2 0 5.6 2.4 7.5 5.3C21.4 7.4 23.8 5 27 5c3.7 0 6 2.4 6 6.5 0 6.3-8.6 14.7-13.5 19.2Z" />
+                </g>
+                <path class="heart__sparks" d="M2 4 0 2m37 2 2-2M1 18h-1m38 0h1M19.5 0v-1" />
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+          <img class="card__image card__image--blank" src="./images/image-1.png" alt="Фургончик на ночной дороге, приглушённые цвета" loading="lazy" />
+          <span class="card__watermark" aria-hidden="true">&lt;/HTML&gt;</span>
+          <div class="card__content">
+            <div class="card__text">
+              <p>На первых этапах мы работали со страхами и сомнениями, которые часто испытывают новички. Один из них — страх перед чистым листом. Это, конечно же, намного сложнее, чем боязнь куска бумаги. Часто за этим ощущением скрываются более глубокие вопросы: с чего начать? а вдруг будет слишком сложно? что, если я не справлюсь?</p>
+              <p class="card__memory">Сначала я не всегда понимал(а), с чего начать. Помогало разбивать большую задачу на маленькие шаги и проверять результат постепенно.</p>
+            </div>
+            <div class="card__buttons">
+              <button class="card__icon-button" type="button" aria-label="Поставить отметку Нравится"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="heart__core" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__contour" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__main-body" d="M19.5 30.7C14.6 26.2 6 17.8 6 11.5 6 7.4 8.3 5 12 5c3.2 0 5.6 2.4 7.5 5.3C21.4 7.4 23.8 5 27 5c3.7 0 6 2.4 6 6.5 0 6.3-8.6 14.7-13.5 19.2Z" />
+                </g>
+                <path class="heart__sparks" d="M2 4 0 2m37 2 2-2M1 18h-1m38 0h1M19.5 0v-1" />
+              </svg></button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">1 спринт: А если не получится?</h2>
+          <img class="card__image card__image--first-project" src="./images/image-2.png" alt="Фургончик на ночной дороге, яркая палитра" loading="lazy" />
+          <span class="card__watermark" aria-hidden="true">&lt;/HTML&gt;</span>
+          <div class="card__content">
+            <div class="card__text">
+              <p>Первый проект — позади! Но это всё ещё самое начало пути. Радость могла быстро померкнуть и смениться ожиданием провала. Или вы, наоборот, могли вдохновиться успехами и поверить в себя.</p>
+              <p class="card__memory">Когда первая работа была готова, я почувствовал(а), что могу справляться с задачами, которые раньше казались сложными. Ошибки стали частью процесса.</p>
+            </div>
+            <div class="card__buttons">
+              <button class="card__icon-button" type="button" aria-label="Поставить отметку Нравится"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="heart__core" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__contour" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__main-body" d="M19.5 30.7C14.6 26.2 6 17.8 6 11.5 6 7.4 8.3 5 12 5c3.2 0 5.6 2.4 7.5 5.3C21.4 7.4 23.8 5 27 5c3.7 0 6 2.4 6 6.5 0 6.3-8.6 14.7-13.5 19.2Z" />
+                </g>
+                <path class="heart__sparks" d="M2 4 0 2m37 2 2-2M1 18h-1m38 0h1M19.5 0v-1" />
+              </svg></button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+          <img class="card__image card__image--ideal" src="./images/image-3.png" alt="Фургончик на ночной дороге, розово-фиолетовая палитра" loading="lazy" />
+          <span class="card__watermark" aria-hidden="true">&lt;/HTML&gt;</span>
+          <div class="card__content">
+            <div class="card__text">
+              <p>На этом этапе вы уже достаточно разбирались в основах вёрстки, чтобы понять, как много ещё впереди. Вы могли попытаться погнаться за идеалом и понять, что он недостижим. А, может, вы вовсе и не подвержены перфекционизму и вместо того, чтобы сделать идеально, старались просто сделать.</p>
+              <p class="card__memory">Я учился(ась) замечать, когда стоит остановиться и не пытаться довести каждую мелочь до совершенства. Главное — чтобы решение работало и было понятным.</p>
+            </div>
+            <div class="card__buttons">
+              <button class="card__icon-button" type="button" aria-label="Поставить отметку Нравится"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="heart__core" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__contour" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__main-body" d="M19.5 30.7C14.6 26.2 6 17.8 6 11.5 6 7.4 8.3 5 12 5c3.2 0 5.6 2.4 7.5 5.3C21.4 7.4 23.8 5 27 5c3.7 0 6 2.4 6 6.5 0 6.3-8.6 14.7-13.5 19.2Z" />
+                </g>
+                <path class="heart__sparks" d="M2 4 0 2m37 2 2-2M1 18h-1m38 0h1M19.5 0v-1" />
+              </svg></button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+          <img class="card__image card__image--team" src="./images/image-4.png" alt="Фургончик на ночной дороге, зелёная палитра" loading="lazy" />
+          <span class="card__watermark" aria-hidden="true">&lt;/HTML&gt;</span>
+          <div class="card__content">
+            <div class="card__text">
+              <p>Всё это время вы были не одиноки (хотя, возможно, иногда и чувствовали, что одни против целого мира). Вас окружали одногруппники, команда сопровождения и просто близкие люди, которым можно пожаловаться, если очередной макет просто так не поддавался. Осваивать что-то новое легче, когда рядом есть единомышленники, не правда ли?</p>
+              <p class="card__memory">Мне помогали вопросы, обсуждения и поддержка. Иногда достаточно было посмотреть на задачу вместе с кем-то, чтобы увидеть решение.</p>
+            </div>
+            <div class="card__buttons">
+              <button class="card__icon-button" type="button" aria-label="Поставить отметку Нравится"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="heart__core" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__contour" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__main-body" d="M19.5 30.7C14.6 26.2 6 17.8 6 11.5 6 7.4 8.3 5 12 5c3.2 0 5.6 2.4 7.5 5.3C21.4 7.4 23.8 5 27 5c3.7 0 6 2.4 6 6.5 0 6.3-8.6 14.7-13.5 19.2Z" />
+                </g>
+                <path class="heart__sparks" d="M2 4 0 2m37 2 2-2M1 18h-1m38 0h1M19.5 0v-1" />
+              </svg></button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+          <img class="card__image card__image--strategy" src="./images/image-5.png" alt="Фургончик на ночной дороге, тёплая палитра" loading="lazy" />
+          <span class="card__watermark" aria-hidden="true">&lt;/HTML&gt;</span>
+          <div class="card__content">
+            <div class="card__text">
+              <p>На этом курсе вы постоянно решали разные задачи. В какой-то момент вам могло показаться, что решения просто иссякли. Значит, пришло время посмотреть на задачу под другим углом.</p>
+              <p class="card__memory">Если привычный способ не срабатывал, я пробовал(а) искать другой подход: перечитать условие, проверить структуру или начать с простого примера.</p>
+            </div>
+            <div class="card__buttons">
+              <button class="card__icon-button" type="button" aria-label="Поставить отметку Нравится"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="heart__core" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__contour" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__main-body" d="M19.5 30.7C14.6 26.2 6 17.8 6 11.5 6 7.4 8.3 5 12 5c3.2 0 5.6 2.4 7.5 5.3C21.4 7.4 23.8 5 27 5c3.7 0 6 2.4 6 6.5 0 6.3-8.6 14.7-13.5 19.2Z" />
+                </g>
+                <path class="heart__sparks" d="M2 4 0 2m37 2 2-2M1 18h-1m38 0h1M19.5 0v-1" />
+              </svg></button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+          <img class="card__image card__image--focus" src="./images/image-6.png" alt="Размытое изображение фургончика на ночной дороге" loading="lazy" />
+          <span class="card__watermark" aria-hidden="true">&lt;/HTML&gt;</span>
+          <div class="card__content">
+            <div class="card__text">
+              <p>Во время учёбы часто возникает чувство, когда не знаешь, за что хвататься. Вроде и проектную пора сдавать, и задачи хочется порешать, и в теории получше разобраться, и жизнь не забыть пожить. В такие моменты очень нужна концентрация. Вспомните, откуда вы её черпали.</p>
+              <p class="card__memory">В сложные моменты мне помогало сделать паузу, выбрать одну ближайшую задачу и двигаться дальше небольшими шагами.</p>
+            </div>
+            <div class="card__buttons">
+              <button class="card__icon-button" type="button" aria-label="Поставить отметку Нравится"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="heart__core" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__contour" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__main-body" d="M19.5 30.7C14.6 26.2 6 17.8 6 11.5 6 7.4 8.3 5 12 5c3.2 0 5.6 2.4 7.5 5.3C21.4 7.4 23.8 5 27 5c3.7 0 6 2.4 6 6.5 0 6.3-8.6 14.7-13.5 19.2Z" />
+                </g>
+                <path class="heart__sparks" d="M2 4 0 2m37 2 2-2M1 18h-1m38 0h1M19.5 0v-1" />
+              </svg></button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">«Сейчас я здесь»</h2>
+          <img class="card__image card__image--now" src="./images/image-7.png" alt="Фургончик на ночной дороге, приглушённая красно-зелёная палитра" loading="lazy" />
+          <span class="card__watermark" aria-hidden="true">&lt;/HTML&gt;</span>
+          <div class="card__content">
+            <div class="card__text">
+              <p>Сейчас вы уже очень много знаете о вёрстке. Но это только начало. Во-первых, впереди ещё много материала про «красотищу». Во-вторых, с окончанием курса учёба не заканчивается. Вёрстка — это целый мир. И этот мир постоянно меняется. Познать его полностью не получится, но это тот случай, когда важен сам процесс познания. Ведь часто путь — и есть результат.</p>
+              <p class="card__memory">Сейчас я лучше понимаю, как устроена веб-разработка, и знаю, что могу продолжать учиться. Впереди ещё много интересного — и это вдохновляет.</p>
+            </div>
+            <div class="card__buttons">
+              <button class="card__icon-button" type="button" aria-label="Поставить отметку Нравится"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="heart__core" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__contour" d="M19.5 34C17.3 31.9 3 19.2 3 11.4 3 5.7 6.8 2 12 2c3.1 0 5.8 1.7 7.5 4.1C21.2 3.7 23.9 2 27 2c5.2 0 9 3.7 9 9.4 0 7.8-14.3 20.5-16.5 22.6Z" />
+                  <path class="heart__main-body" d="M19.5 30.7C14.6 26.2 6 17.8 6 11.5 6 7.4 8.3 5 12 5c3.2 0 5.6 2.4 7.5 5.3C21.4 7.4 23.8 5 27 5c3.7 0 6 2.4 6 6.5 0 6.3-8.6 14.7-13.5 19.2Z" />
+                </g>
+                <path class="heart__sparks" d="M2 4 0 2m37 2 2-2M1 18h-1m38 0h1M19.5 0v-1" />
+              </svg></button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <div class="save-wrap content-width">
+        <button class="button save-button" type="button" id="open-dialog">
+          <svg class="save-button__icon" aria-hidden="true"><use href="#floppy-icon" /></svg>
+          <span class="button__text">Сохранить на память</span>
+        </button>
+      </div>
+    </main>
+
+    <dialog class="dialog" id="memory-dialog" aria-labelledby="dialog-title">
+      <div class="dialog__content">
+        <svg class="dialog__icon" aria-hidden="true"><use href="#floppy-icon" /></svg>
+        <p class="dialog__message" id="dialog-title">Вставьте дискету, чтобы продолжить</p>
+      </div>
+      <form method="dialog"><button class="button dialog__button" type="submit"><span class="button__text">ок</span></button></form>
+    </dialog>
+
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>

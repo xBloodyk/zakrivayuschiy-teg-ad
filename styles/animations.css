@@ -1,11 +1,28 @@
-/* Опишите в этом файле все keyframes для проекта и стили анимаций иконки Like.
+.like-icon .heart__contour { transition: fill .1s linear; }
+.like-icon .heart__core { transition: fill .3s linear .03s; }
+.like-icon .heart__main-body { transition: fill .3s linear; }
+.like-icon .heart__sparks { transition: opacity .3s ease-in; }
+.like-icon .heart { transform-origin: center; }
+.card__icon-button:focus-visible { outline: none; border-color: var(--outline-color); transition: border-color .3s ease; }
+.card__icon-button:focus:not(:focus-visible) { outline: none; }
+.card__icon-button:hover .heart__core { fill: var(--accent-color); transition-delay: 0s; }
+.card__icon-button:hover .heart__main-body { fill: var(--accent-color); transition-delay: .05s; }
+.card__icon-button:active .heart__core,
+.card__icon-button:active .heart__main-body { fill: var(--accent-color); transition-delay: 0s; }
+.like-icon.is-liked .heart__core,
+.like-icon.is-liked .heart__main-body { fill: var(--accent-color); transition: fill .3s linear; }
+.like-icon.is-liked .heart__contour { fill: var(--accent-color); transition: fill .3s linear .06s; }
+.like-icon.is-liked .heart { animation: heart-scale .3s ease-in .1s both; }
+.like-icon.is-liked .heart__sparks { animation: heart-sparks .3s ease-in .3s both; }
 
-Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
-✦ like-icon — для svg-иконки анимированного сердца
-✦ card__like-button — для кнопки Like рядом с иконкой
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
-✦ button__text — для обозначения текстового элемента внутри кнопки
-
-*/
+@keyframes heart-scale {
+  from { transform: scale(1); }
+  to { transform: scale(1.25); }
+}
+@keyframes heart-sparks {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

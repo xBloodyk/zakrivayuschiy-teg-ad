@@ -1,1 +1,15 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+:root {
+  --font-main: 'Inter', Arial, sans-serif;
+  --font-accent: 'PressStart2P', fantasy;
+  --font-weight-main: 400;
+  --font-weight-bold: 700;
+  --page-background: #e7e7e7;
+  --main-color: #000;
+  --surface-color: #fff;
+  --accent-color: #f00;
+  --border-color: #000;
+  --outline-color: #f00;
+  --content-width: clamp(320px, 100% - 32px, 700px);
+  --card-gap: 50px;
+  --card-padding: 25px;
+}
